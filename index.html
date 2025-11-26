@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Bootstrap Page</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.min.js"></script>
+
+    <style>
+        .container {
+            max-width: fit-content;
+            background-color: beige;
+        }
+
+        .container-fluid {
+            background-color: rgb(175, 145, 106);
+            margin: 0;
+            padding: 10px;
+        }
+
+        .carousel {
+            width: 800px;
+            align-content: center;
+        }
+
+        .carousel-caption {
+            color: black;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 800px;
+            height: 500px;
+        }
+
+        footer {
+            background-color: rgb(175, 145, 106);
+            padding: 5px;
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-3">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">PB</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#welcome">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Products</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <h1 class="text-center">Pine's Brew</h1>
+        <p class="text-center text-muted">A Cordillera-based cafe and coffee shop, located in the City of Pines.</p>
+        <hr>
+        <h4>Welcome!</h4>
+        <p>
+            Pine's Brew is a Cordillera-based cafe and coffee shop, featuring blends from different provinces in the
+            Cordillera. Each unique and robust flavor is sure to sure to bring a newfound liking to your taste buds.
+            We currently have 4 branches around the city of Baguio, and we're still doing our best to improve our reach.
+        </p>
+
+        <h4>About Us</h4>
+        <p>
+            Starting as a small shop around the neighborhood, word got around about a quaint shop with potential to have
+            a larger prescence. After saving up for a good business plan, years pass to create the coffee shop its
+            customers now know and love today, Pine's Brew Cafe and Coffee Shop.
+        </p>
+
+        <h4>Products</h4>
+
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/beans1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>"Baguio Beans"</h5>
+                        <p>A community-created choice of coffee beans, a mixed brew.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/barako.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Kapeng Barako</h5>
+                        <p>Beans grown in Batangas, a Philippine local specialty.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/nescafe.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>"Nescafe"</h5>
+                        <p>Instant coffee, originating in the Philippines.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Pine's Brew. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
